@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Staff</title>
+</head>
+<body>
+    <div style="display: flex; gap: 20px; align-items: center;">
+        <a href="/" style="margin: 0;">Home</a>
+        <a href="/spaces" style="margin: 0;">My Spaces</a>
+    </div>
+    <h1>Staff</h1>
+    <ul>
+        <li th:each="staff : ${allStaffs}">
+            <strong th:text="${staff.name + ' ------------ ' + staff.role}"></strong>
+        </li>
+    </ul>
+</body>
+</html>

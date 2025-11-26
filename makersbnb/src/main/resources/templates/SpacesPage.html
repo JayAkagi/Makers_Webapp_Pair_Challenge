@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Spaces</title>
+</head>
+<body>
+    <div style="display: flex; gap: 20px; align-items: center;">
+        <a href="/" style="margin: 0;">Home</a>
+    </div>
+    <ul>
+        <li th:each="space : ${allSpaces}">
+            <strong th:text="${space.name}"></strong>
+        </li>
+    </ul>
+</body>
+</html>

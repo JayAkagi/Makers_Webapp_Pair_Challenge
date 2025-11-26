@@ -1,0 +1,8 @@
+DROP TABLE IF EXISTS staff;
+DROP SEQUENCE IF EXISTS staff_id_seq;
+
+CREATE TABLE staff(
+    id BIGSERIAL PRIMARY KEY,
+    name VARCHAR(255),
+    role VARCHAR(255)
+);

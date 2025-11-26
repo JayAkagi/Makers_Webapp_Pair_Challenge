@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.w3.org/1999/xhtml">
+
+<head>
+    <title>MakersBnB</title>
+</head>
+
+<body><div style="display: flex; gap: 20px; align-items: center;">
+    <a href="/spaces" style="margin: 0;">Book Spaces</a>
+    <a href="/spaces" style="margin: 0;">My Spaces</a>
+    <a href="/team" style="margin: 0;">The Team</a>
+</div>
+
+
+<h1>Welcome to MakersBnB</h1>
+<h3 th:text="${nSpaces} + ' spaces are waiting to be discovered'"></h3>
+<h4 th:text="${bookingsLastweek} + ' bookings made last week'"></h4>
+
+
+
+<h4>Recent Reviews</h4>
+<ul>
+    <li th:each="review : ${reviews}" th:text="${review}"></li>
+</ul>
+
+
+</body>
+
+</html>
