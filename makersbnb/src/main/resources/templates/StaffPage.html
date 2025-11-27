@@ -5,15 +5,19 @@
     <title>Staff</title>
 </head>
 <body>
-    <div style="display: flex; gap: 20px; align-items: center;">
-        <a href="/" style="margin: 0;">Home</a>
+    <body><div style="display: flex; gap: 20px; align-items: center;">
+        <a href="/" style="margin: 0;">MakersBnB</a>
+        <a href="/spaces/new" style="margin: 0;">Add Spaces</a>
         <a href="/spaces" style="margin: 0;">My Spaces</a>
+        <a href="/team" style="margin: 0;">The Team</a>
     </div>
     <h1>Staff</h1>
-    <ul>
-        <li th:each="staff : ${allStaffs}">
-            <strong th:text="${staff.name + ' ------------ ' + staff.role}"></strong>
-        </li>
-    </ul>
+    <div >
+        <h3 th:each="staff : ${allStaffs}" style="font-family: monospace;">
+            <strong th:text="${staff.name}"></strong>
+            |
+            <strong th:text="${staff.role}"></strong>
+        </h3>
+    </div>
 </body>
 </html>

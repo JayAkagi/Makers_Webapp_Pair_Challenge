@@ -5,6 +5,13 @@
     <title>Title</title>
 </head>
 <body>
+    <div style="display: flex; gap: 20px; align-items: center;">
+        <a href="/" style="margin: 0;">MakersBnB</a>
+        <a href="/spaces/new" style="margin: 0;">Add Spaces</a>
+        <a href="/spaces" style="margin: 0;">My Spaces</a>
+        <a href="/team" style="margin: 0;">The Team</a>
+    </div>
+    <h1>FORM</h1>
     <form th:action="@{/spaces}" th:object="${space}" method="post">
     <label th:for="name">Name:</label>
     <input type="text" th:field="*{name}"/> <br>

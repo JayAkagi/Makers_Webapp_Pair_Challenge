@@ -5,13 +5,24 @@
     <title>My Spaces</title>
 </head>
 <body>
-    <div style="display: flex; gap: 20px; align-items: center;">
-        <a href="/" style="margin: 0;">Home</a>
+    <body><div style="display: flex; gap: 20px; align-items: center;">
+        <a href="/" style="margin: 0;">MakersBnB</a>
+        <a href="/spaces/new" style="margin: 0;">Add Spaces</a>
+        <a href="/spaces" style="margin: 0;">My Spaces</a>
+        <a href="/team" style="margin: 0;">The Team</a>
     </div>
+<!--    <div>-->
+<!--        <h3 href="/team" style="margin: 0;">The Team</h3>-->
+<!--    </div>-->
+    <h3 th:each="space : ${allSpaces}" style="font-family: monospace;">
+        <span style="display:inline-block; width:120px;" th:text="${space.name}"></span>
+        │
+        <span style="display:inline-block; width:80px;" th:text="${space.price}"></span>
+        │
+        <span style="display:inline-block; width:200px;" th:text="${space.description}"></span>
+    </h3>
     <ul>
-        <li th:each="space : ${allSpaces}">
-            <strong th:text="${space.name}"></strong>
-        </li>
+
     </ul>
 </body>
 </html>

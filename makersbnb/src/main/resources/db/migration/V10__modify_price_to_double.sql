@@ -1,0 +1,2 @@
+ALTER table spaces
+ALTER COLUMN price TYPE NUMERIC(10,2);

@@ -10,7 +10,8 @@ public class Space {
     private Long id;
     private String name;
     private String description;
-    private Float price;
+    private Double price;
+    private String rules;
 
     public Space(){
 
@@ -23,7 +24,7 @@ public class Space {
     public String getName(){
         return this.name;
     }
-    public void setame(String name){
+    public void setName(String name){
         this.name = name;
     }
 
@@ -35,11 +36,19 @@ public class Space {
         this.description = description;
     }
 
-    public float getPrice(){
+    public Double getPrice(){
         return this.price;
     }
 
-    public void setPrice(Float price){
+    public void setPrice(Double price){
         this.price = price;
+    }
+
+    public String getRules() {
+        return rules;
+    }
+
+    public void setRules(String rules) {
+        this.rules = rules;
     }
 }

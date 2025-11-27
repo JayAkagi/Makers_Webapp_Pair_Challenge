@@ -21,12 +21,12 @@ public class StaticPageController {
     public ModelAndView landingPage(){
         ModelAndView modelAndView = new ModelAndView("/LandingPage");
         Integer nSpaces = 100;
-        Integer bookedSpace = Math.toIntExact(spaceRepository.count());
+        Integer ownedSpace = Math.toIntExact(spaceRepository.count());
         String[] reviews = new String[] {"Awesome", "Nice", "Perfect"};
 
         modelAndView.addObject("nSpaces", nSpaces);
         modelAndView.addObject("reviews", reviews);
-        modelAndView.addObject("bookingsLastweek", bookedSpace);
+        modelAndView.addObject("ownedSpace", ownedSpace);
 
         return modelAndView;
     }
